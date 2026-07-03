@@ -13,7 +13,7 @@ This project automates the build, test, security scanning, Docker image creation
 - Monitoring with Prometheus and Grafana
 
 ## Technologies Used
-- Java 17
+- Java 17 and Java 21
 - Spring Boot
 - Maven
 - Git & GitHub
